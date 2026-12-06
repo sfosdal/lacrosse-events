@@ -1184,6 +1184,130 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/tyler-henry-the-hollywood-medium-an-welch-minnesota-12-04-2026/event/06006531F7FDFDDE",
    "age21": true
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "09:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Rochester Dance Company presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/rochester-dance-company-presents-the-nutcracker-rochester-minnesota-12-05-2026/event/06006546A09A981D",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:48:49.981Z",
+    "from": 25.15
+   }
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Splash Bash Birthday Package",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/splash-bash-birthday-package-tickets-YD1TV9?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "21+ Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/21-reserved-luxury-seating-tickets-7NV451?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Activity Pool Reserved Luxury Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/activity-pool-reserved-luxury-seating-tickets-4RJ82Z?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Treasure Island Resort & Casino",
+   "title": "Cabana Seating",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.universe.com/events/cabana-seating-tickets-PFX45H?ref=ticketmaster",
+   "type": "sports"
+  },
+  {
+   "venue": "Mayo Civic Center",
+   "title": "Rochester Dance Company presents The Nutcracker",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/rochester-dance-company-presents-the-nutcracker-rochester-minnesota-12-05-2026/event/06006546A0A09827",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T01:49:10.219Z",
+    "from": 25.15
+   }
   }
  ]
 }
