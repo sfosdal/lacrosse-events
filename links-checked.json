@@ -1,10 +1,10 @@
 {
  "links": {
-  "http://www.kingcenter.com/": "2026-12-05",
-  "https://www.lacrossecenter.com/": "2026-12-05",
-  "https://www.mayociviccenter.com/events": "2026-12-05",
-  "https://www.pablocenter.org/events/": "2026-12-05",
-  "https://www.ticasino.com/events": "2026-12-05"
+  "http://www.kingcenter.com/": "2026-12-08",
+  "https://www.lacrossecenter.com/": "2026-12-08",
+  "https://www.mayociviccenter.com/events": "2026-12-08",
+  "https://www.pablocenter.org/events/": "2026-12-08",
+  "https://www.ticasino.com/events": "2026-12-08"
  },
  "guard": {
   "http://www.kingcenter.com/": "2026-12-05",
